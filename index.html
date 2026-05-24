@@ -1,0 +1,643 @@
+<!-- =========================
+FILE : index.html
+========================= -->
+
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>
+PASIGO - Marketplace UMKM Lokal
+</title>
+
+<link rel="stylesheet"
+href="style.css">
+
+<link rel="preconnect"
+href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- FLOAT ADMIN -->
+
+<a href="https://wa.me/62895327715278"
+class="admin-float"
+target="_blank">
+
+<img src="https://cdn-icons-png.flaticon.com/512/4712/4712109.png">
+
+</a>
+
+<!-- NAVBAR -->
+
+<header class="navbar">
+
+<div class="logo-area">
+
+<img src="logo.png"
+class="logo-img">
+
+<div class="logo-text">
+
+<h2>PASIGO</h2>
+
+<p>
+Dari Desa Untuk Indonesia
+</p>
+
+</div>
+
+</div>
+
+<nav>
+
+<a href="#">Beranda</a>
+
+<a href="#produk">
+Produk
+</a>
+
+<a href="#seller">
+Seller
+</a>
+
+<a href="#kontak">
+Kontak
+</a>
+
+</nav>
+
+<div class="nav-right">
+
+<button class="login-btn"
+onclick="openLogin()">
+
+Login
+
+</button>
+
+<div class="cart">
+
+🛒
+
+<span id="cart-count">
+0
+</span>
+
+</div>
+
+</div>
+
+</header>
+
+<!-- POPUP KERANJANG -->
+
+<div class="cart-popup"
+id="cartPopup">
+
+<h2>
+Keranjang Belanja
+</h2>
+
+<div id="cart-items">
+
+<p>
+Belum ada produk
+</p>
+
+</div>
+
+<button onclick="checkoutWA()"
+class="checkout-btn">
+
+Checkout Sekarang
+
+</button>
+
+</div>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="hero-text">
+
+<span class="tagline">
+
+Marketplace UMKM Lokal Premium
+
+</span>
+
+<h1>
+
+PASIGO <br>
+Marketplace UMKM Lokal
+
+</h1>
+
+<p>
+
+Belanja produk lokal warga
+Pasir Jaya Cikupa.
+Produk hasil kebun,
+fashion lokal,
+makanan khas,
+dan kerajinan tangan premium.
+
+</p>
+
+<div class="hero-btn-group">
+
+<button class="hero-btn">
+
+Belanja Sekarang
+
+</button>
+
+<button class="hero-outline"
+onclick="openSeller()">
+
+Jadi Seller
+
+</button>
+
+</div>
+
+</div>
+
+<div class="hero-image">
+
+<img src="https://images.unsplash.com/photo-1542838132-92c53300491e?q=80&w=1200&auto=format&fit=crop">
+
+</div>
+
+</section>
+
+<!-- ABOUT PASIGO -->
+
+<section class="about-pasigo">
+
+<div class="about-title">
+
+<span>
+Marketplace UMKM Lokal Indonesia
+</span>
+
+<h2>
+
+PASIGO:
+Langsung dari UMKM Lokal
+Pasir Jaya
+
+</h2>
+
+</div>
+
+<div class="about-content">
+
+<p>
+
+PASIGO merupakan marketplace
+UMKM lokal Pasir Jaya Cikupa
+yang membantu para pelaku usaha,
+petani,
+penjual makanan khas,
+fashion lokal,
+dan pengrajin lokal
+agar mendapatkan pasar lebih luas.
+
+</p>
+
+<p>
+
+Melalui PASIGO,
+warga tidak hanya menjual produk,
+tetapi juga memperkenalkan
+cerita usaha,
+proses kreatif,
+dan kualitas produk lokal
+kepada seluruh Indonesia.
+
+</p>
+
+<h3>
+
+PASIGO Dipercaya Pembeli Lokal
+
+</h3>
+
+<p>
+
+PASIGO menjadi wadah digital
+untuk mendukung UMKM lokal
+Pasir Jaya berkembang lebih modern.
+
+</p>
+
+<div class="kategori-list">
+
+<span>🌾 Hasil Kebun</span>
+
+<span>🍌 Keripik Pisang</span>
+
+<span>👕 Fashion Lokal</span>
+
+<span>👜 Kerajinan</span>
+
+<span>🥘 Makanan Khas</span>
+
+<span>🎁 Produk UMKM</span>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- FITUR -->
+
+<section class="fitur">
+
+<div class="fitur-card">
+
+🌾
+
+<h3>
+Produk Lokal
+</h3>
+
+<p>
+Produk asli warga Pasir Jaya
+</p>
+
+</div>
+
+<div class="fitur-card">
+
+💳
+
+<h3>
+Pembayaran Lengkap
+</h3>
+
+<p>
+QRIS, Transfer dan COD
+</p>
+
+</div>
+
+<div class="fitur-card">
+
+🚚
+
+<h3>
+Pengiriman Nasional
+</h3>
+
+<p>
+Bisa kirim seluruh Indonesia
+</p>
+
+</div>
+
+<div class="fitur-card">
+
+🛍️
+
+<h3>
+Hubungi Seller
+</h3>
+
+<p>
+Bisa chat langsung seller
+</p>
+
+</div>
+
+</section>
+
+<!-- PRODUK -->
+
+<section class="produk"
+id="produk">
+
+<div class="title">
+
+<h2>
+
+Produk UMKM Lokal
+
+</h2>
+
+<p>
+
+Produk pilihan terbaik warga
+Pasir Jaya
+
+</p>
+
+</div>
+
+<!-- PRODUK 1 -->
+
+<div class="produk-box">
+
+<div class="produk-gallery">
+
+<img src="https://images.unsplash.com/photo-1603046891744-1f76eb10aec2?q=80&w=800&auto=format&fit=crop">
+
+<div class="small-gallery">
+
+<img src="https://images.unsplash.com/photo-1518977676601-b53f82aba655?q=80&w=800&auto=format&fit=crop">
+
+<img src="https://images.unsplash.com/photo-1566383444833-43b17f7f6f4b?q=80&w=800&auto=format&fit=crop">
+
+<img src="https://images.unsplash.com/photo-1587049352851-8d4e89133924?q=80&w=800&auto=format&fit=crop">
+
+</div>
+
+</div>
+
+<div class="produk-detail">
+
+<span class="badge">
+
+Best Seller
+
+</span>
+
+<h2>
+
+Cabai Organik Premium
+
+</h2>
+
+<h3>
+
+Rp 15.000 / Kg
+
+</h3>
+
+<p>
+
+Cabai segar hasil kebun warga
+Pasir Jaya tanpa bahan kimia.
+
+</p>
+
+<div class="payment-info">
+
+<span>💳 QRIS</span>
+
+<span>🏦 Transfer</span>
+
+<span>🚚 COD</span>
+
+<span>📦 Luar Kota</span>
+
+</div>
+
+<div class="payment-box">
+
+<h4>
+Pembayaran
+</h4>
+
+<div class="payment-item">
+
+🏦 BCA
+<br>
+1234567890
+<br>
+a/n PASIGO UMKM
+
+</div>
+
+<div class="payment-item">
+
+💳 QRIS Tersedia
+
+</div>
+
+</div>
+
+<div class="seller-info">
+
+👨‍🌾 Seller :
+Pak Ahmad
+
+<br>
+
+📍 Pasir Jaya Cikupa
+
+</div>
+
+<div class="produk-btn">
+
+<button onclick="addToCart(
+'Cabai Organik Premium',
+'Rp15.000',
+'Pak Ahmad',
+'BCA 1234567890'
+)">
+
++ Keranjang
+
+</button>
+
+<button class="wa-btn"
+onclick="chatSeller(
+'Cabai Organik Premium',
+'Pak Ahmad'
+)">
+
+Hubungi Seller
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- SELLER -->
+
+<section class="seller"
+id="seller">
+
+<div class="seller-text">
+
+<h2>
+
+Daftar Jadi Seller PASIGO
+
+</h2>
+
+<p>
+
+Warga Pasir Jaya maupun luar daerah
+bisa menjual produk UMKM lokal.
+
+</p>
+
+<ul>
+
+<li>
+✅ Komisi hingga 20%
+</li>
+
+<li>
+✅ Bisa dropship
+</li>
+
+<li>
+✅ Produk tampil premium
+</li>
+
+</ul>
+
+<button class="join-btn"
+onclick="openSeller()">
+
+Gabung Sekarang
+
+</button>
+
+</div>
+
+<div class="seller-image">
+
+<img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?q=80&w=1200&auto=format&fit=crop">
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer id="kontak">
+
+<h2>
+
+🍃 PASIGO
+
+</h2>
+
+<p>
+
+Marketplace UMKM Lokal
+Pasir Jaya Cikupa
+
+</p>
+
+<div class="footer-contact">
+
+📞 Admin :
+0895327715278
+
+</div>
+
+</footer>
+
+<!-- LOGIN POPUP -->
+
+<div class="popup"
+id="loginPopup">
+
+<div class="popup-box">
+
+<span class="close"
+onclick="closeLogin()">
+
+✖
+
+</span>
+
+<h2>
+Login PASIGO
+</h2>
+
+<input type="text"
+placeholder="Masukkan Nama">
+
+<input type="password"
+placeholder="Password">
+
+<button onclick="loginUser()">
+
+Masuk
+
+</button>
+
+</div>
+
+</div>
+
+<!-- SELLER POPUP -->
+
+<div class="popup"
+id="sellerPopup">
+
+<div class="popup-box">
+
+<span class="close"
+onclick="closeSeller()">
+
+✖
+
+</span>
+
+<h2>
+
+Daftar Seller PASIGO
+
+</h2>
+
+<input type="text"
+id="sellerNama"
+placeholder="Nama Lengkap">
+
+<input type="text"
+id="sellerDaerah"
+placeholder="Asal Daerah">
+
+<input type="text"
+id="sellerProduk"
+placeholder="Produk Yang Dijual">
+
+<input type="text"
+id="sellerWa"
+placeholder="Nomor WhatsApp">
+
+<input type="text"
+id="sellerRek"
+placeholder="Nomor Rekening">
+
+<button onclick="kirimSeller()">
+
+Kirim Biodata
+
+</button>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
